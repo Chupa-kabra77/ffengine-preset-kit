@@ -1,0 +1,175 @@
+{
+  "format": "ff-engine-preset",
+  "version": 1,
+  "exportedAt": "2026-01-01T00:00:00.000Z",
+  "source": "ЗАПОЛНИТЬ: откуда цифры, за какой период, что аннуализировано",
+  "settings": {
+    "activeCategories": 1,
+    "products": [
+      {
+        "name": "Категория 1",
+        "years": [
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0}
+        ],
+        "matQty": [0, 0, 0, 0, 0],
+        "matPrice": [0, 0, 0, 0, 0],
+        "matDelivery": [0, 0, 0, 0, 0],
+        "packaging": [0, 0, 0, 0, 0],
+        "defect": [0, 0, 0, 0, 0]
+      },
+      {
+        "name": "Категория 2",
+        "years": [
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0}
+        ],
+        "matQty": [0, 0, 0, 0, 0],
+        "matPrice": [0, 0, 0, 0, 0],
+        "matDelivery": [0, 0, 0, 0, 0],
+        "packaging": [0, 0, 0, 0, 0],
+        "defect": [0, 0, 0, 0, 0]
+      },
+      {
+        "name": "Категория 3",
+        "years": [
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0},
+          {"vol": 0, "price": 0, "disc": 0, "ret": 0, "ownShare": 100, "partShare": 0, "mpShare": 0}
+        ],
+        "matQty": [0, 0, 0, 0, 0],
+        "matPrice": [0, 0, 0, 0, 0],
+        "matDelivery": [0, 0, 0, 0, 0],
+        "packaging": [0, 0, 0, 0, 0],
+        "defect": [0, 0, 0, 0, 0]
+      }
+    ],
+    "labor": [[], [], []],
+    "team": [
+      {
+        "id": "t-1",
+        "name": "Сотрудник 1",
+        "type": "outsource",
+        "startDate": "2026-01-01",
+        "salaries": [0, 0, 0, 0, 0]
+      }
+    ],
+    "admin": [{"id": "a-1", "name": "Административные", "amounts": [0, 0, 0, 0, 0]}],
+    "capexEquip": [],
+    "capexDev": [],
+    "capexMkt": [],
+    "rent": {
+      "productionRate": [0, 0, 0, 0, 0],
+      "productionArea": [0, 0, 0, 0, 0],
+      "warehouseRate": [0, 0, 0, 0, 0],
+      "warehouseArea": [0, 0, 0, 0, 0],
+      "officeRate": [0, 0, 0, 0, 0],
+      "officeArea": [0, 0, 0, 0, 0]
+    },
+    "marketing": {
+      "paidPct": [10, 20, 30, 30, 40],
+      "organicPct": [90, 80, 70, 70, 60],
+      "subBase": [0, 0, 0, 0, 0],
+      "fixedExpenses": []
+    },
+    "financing": {
+      "autoLoan": false,
+      "autoLoanAmount": 0,
+      "autoLoanMonths": 36,
+      "manualLoan": false,
+      "manualLoanAmount": 0,
+      "manualLoanMonth": 1,
+      "manualLoanTermMonths": 12
+    },
+    "taxes": {
+      "bizForm": "ip",
+      "taxMode": "usn6",
+      "useInflation": false,
+      "useFX": false,
+      "useSeason": false,
+      "useVAT": false,
+      "vatScheme": "spec",
+      "applyContribDeduction": true,
+      "vatDeductCogs": 0,
+      "vatDeductLabor": 0,
+      "vatDeductMkt": 0,
+      "vatDeductRent": 0,
+      "vatDeductAdm": 0,
+      "vatDeductCapex": 0
+    },
+    "sprav": {
+      "inflation": [5.3, 4, 4, 4, 4],
+      "usdRate": [84, 91, 96, 101, 101],
+      "cbrRate": 14,
+      "bankSpread": 3,
+      "siteConv": 1,
+      "acquiring": 2,
+      "fbsRates": [41, 41, 41, 41, 41],
+      "fboRates": [41, 41, 41, 41, 41],
+      "mpModel": "FBS",
+      "mpLogistics": 140,
+      "mpAds": 5,
+      "dealerDiscount": 50,
+      "mpStorage": [5, 5, 5, 5, 5],
+      "mpReturnLog": [0, 0, 0, 0, 0],
+      "churn": 5,
+      "crOrganic": 0.05,
+      "ctrSubscriber": 2,
+      "reach": 5000,
+      "reachRate": 37.5,
+      "reachBase": 500,
+      "pubCost": [2500, 2500, 2500, 2500, 2500],
+      "contentFot": 0,
+      "cpmVK": 150,
+      "cpmYa": 400,
+      "ctrVK": 0.5,
+      "ctrYa": 0.5,
+      "crVK": 1.5,
+      "crYa": 2,
+      "budgetVK": 50,
+      "budgetYa": 50,
+      "usn6Rate": 6,
+      "usn15Rate": 15,
+      "osnoRate": 25,
+      "fot_contrib": 30.2,
+      "vatThresholdRub": 60000000,
+      "vatRate": 22,
+      "ipFixedContrib": 57390,
+      "ipExtraCap": 321818,
+      "vatThreshold0": 20,
+      "vatThreshold1": 272.5,
+      "vatThreshold2": 490.5,
+      "seasonCoeffs": [0.7, 0.8, 1, 1.1, 1, 0.9, 0.8, 0.9, 1.1, 1.2, 1.3, 1.1]
+    },
+    "channels": {
+      "ownShare": [[100, 100, 100, 100, 100], [100, 100, 100, 100, 100], [100, 100, 100, 100, 100]],
+      "partShare": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]],
+      "mpShare": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]],
+      "mpModel": ["FBS", "FBS", "FBS", "FBS", "FBS"],
+      "dealerDiscounts": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+    },
+    "turnover": [1, 1, 1, 1, 1],
+    "ownerTarget": {
+      "mode": "yearly",
+      "targetNpYear": [0, 0, 0, 0, 0],
+      "useTargetInRiskRadar": false,
+      "divPct": 0,
+      "evMultiplier": 4,
+      "dividendEnabled": false,
+      "dividendStartYear": 2028
+    },
+    "subscription": {
+      "enabled": false,
+      "startCustomers": 0,
+      "newCustomersShare": [100, 0, 0]
+    }
+  }
+}
